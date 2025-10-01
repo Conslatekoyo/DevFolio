@@ -1,0 +1,68 @@
+Perfect ✅ I’ll update the **portfolio prompt** to include your certifications so they appear as a dedicated section.
+
+---
+
+### Updated Portfolio Prompt
+
+**Prompt:**
+Create a professional portfolio website for a **Software Engineer** named **Conslate A. Koyo**. The website should have a clean, modern, and minimal design. Sections should include:
+
+1. **Introduction**
+
+   * Headline:
+     *“Hi, I’m Conslate Koyo – a Software Engineer passionate about building impactful and technically sound products.”*
+   * Short bio:
+     *“I specialize in Python, Machine Learning, and product-oriented software engineering. With experience in software development and product management, I bridge the gap between technical requirements and user needs.”*
+
+2. **Why Hire Me**
+
+   * Ability to combine technical expertise with product management insights.
+   * Strong skills in software engineering, problem-solving, and cross-functional collaboration.
+   * Proven track record of building real-world applications that improve user experience and efficiency.
+
+3. **Skills**
+
+   * **Technical Skills:** Python, Django, Machine Learning (Scikit-Learn, TensorFlow, PyTorch), Git & GitHub, API Development, UI/UX with Figma, Cloud basics (AWS).
+   * **Non-Technical Skills:** Agile & Scrum, Product Roadmapping, Market Research, Cross-functional Collaboration, Problem Solving, Prototyping & Testing.
+
+4. **Projects** (showcase in cards with titles, descriptions, and links)
+
+   * **Vumbua** – A three-in-one self-care application that offers personalized recommendations for haircare, skincare, and self-care.
+     🔗 [Visit Vumbua](https://www.vumbua.cc/)
+   * **Ultra Clean Concept** – A platform that helps drivers find nearby filling stations, compare prices, and track locations.
+     🔗 [Explore Ultra Clean](https://oil-gas-mvp.vercel.app/)
+   * **Green Wells Hackathon Project** – A hackathon platform for Green Wells Energies that enables students to register, submit ideas, and collaborate.
+     🔗 [Green Wells Hackathon](https://greenwellshackathon.com/)
+
+   *(Optional: Add GitHub links to personal projects like Image Classification & Sentiment Analysis.)*
+
+5. **Certifications**
+
+   * Human Factors in AI – Duke University
+   * Machine Learning Foundations for Product Managers – Duke University
+   * Managing Machine Learning Projects – Duke University
+   * Generative AI for Product Managers – LinkedIn
+   * Exercising Leadership – Aspire Institute
+
+6. **What My Clients Say** (Testimonials)
+
+   * *“Conslate was instrumental in transforming our idea into a real, user-friendly solution.”*
+   * *“Great at breaking down complex technical problems into simple, working solutions.”*
+
+7. **Education**
+
+   * AI Product Management, Duke University (2023–2024)
+   * Diploma in Information Technology, AkiraChix, Nairobi (2022)
+
+8. **Contact Me**
+
+   * Email: [conslatekoyo@gmail.com](mailto:conslatekoyo@gmail.com)
+   * LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/conslate-koyo-273a361b1/)
+   * GitHub: [GitHub Profile](https://github.com/Conslatekoyo)
+
+9. **Call-to-Action (CTA)**
+   End with a strong message like *“Let’s Build Something Great Together”* or a button that says *“Hire Me”*.
+
+---
+
+Do you want me to now **convert this prompt into actual portfolio code (React + Tailwind)** so you can deploy it, or would you prefer to keep it just as text for AI builders like Replit/V0?
