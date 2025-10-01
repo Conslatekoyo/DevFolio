@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Menu, X, Moon, Sun } from "lucide-react";
+import { Menu, X, Moon, Sun, FileText } from "lucide-react";
 import { useTheme } from "@/hooks/use-theme";
+import { Link } from "wouter";
 
 interface NavigationProps {
   activeSection: string;
@@ -79,6 +80,10 @@ export default function Navigation({ activeSection }: NavigationProps) {
                 <Moon className="h-5 w-5 text-foreground" />
               )}
             </button>
+            <Link href="/resume" className="inline-flex items-center px-4 py-2 rounded-lg border border-border font-medium text-sm hover:bg-muted transition-colors" data-testid="link-resume-nav">
+              <FileText className="h-4 w-4 mr-2" />
+              Resume
+            </Link>
             <a
               href="#contact"
               onClick={(e) => {
@@ -129,6 +134,10 @@ export default function Navigation({ activeSection }: NavigationProps) {
                   {link.label}
                 </a>
               ))}
+              <Link href="/resume" className="inline-flex items-center justify-center px-4 py-2 rounded-lg border border-border font-medium text-sm hover:bg-muted transition-colors" data-testid="link-resume-mobile">
+                <FileText className="h-4 w-4 mr-2" />
+                Resume
+              </Link>
               <div className="flex gap-2">
                 <button
                   onClick={toggleTheme}
