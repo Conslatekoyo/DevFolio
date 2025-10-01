@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Moon, Sun } from "lucide-react";
+import { useTheme } from "@/hooks/use-theme";
 
 interface NavigationProps {
   activeSection: string;
@@ -7,6 +8,7 @@ interface NavigationProps {
 
 export default function Navigation({ activeSection }: NavigationProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { theme, toggleTheme } = useTheme();
 
   const navLinks = [
     { href: "#about", label: "About" },
@@ -26,7 +28,7 @@ export default function Navigation({ activeSection }: NavigationProps) {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-black/80 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
@@ -64,7 +66,19 @@ export default function Navigation({ activeSection }: NavigationProps) {
             ))}
           </div>
 
-          <div className="hidden md:block">
+          <div className="hidden md:flex items-center gap-4">
+            <button
+              onClick={toggleTheme}
+              className="p-2 rounded-lg hover:bg-muted transition-colors"
+              data-testid="button-theme-toggle"
+              aria-label="Toggle theme"
+            >
+              {theme === "dark" ? (
+                <Sun className="h-5 w-5 text-foreground" />
+              ) : (
+                <Moon className="h-5 w-5 text-foreground" />
+              )}
+            </button>
             <a
               href="#contact"
               onClick={(e) => {
@@ -115,17 +129,36 @@ export default function Navigation({ activeSection }: NavigationProps) {
                   {link.label}
                 </a>
               ))}
-              <a
-                href="#contact"
-                onClick={(e) => {
-                  e.preventDefault();
-                  scrollToSection("#contact");
-                }}
-                className="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary text-primary-foreground font-medium text-sm hover:opacity-90 transition-opacity"
-                data-testid="button-hire-me-mobile"
-              >
-                Hire Me
-              </a>
+              <div className="flex gap-2">
+                <button
+                  onClick={toggleTheme}
+                  className="flex-1 inline-flex items-center justify-center px-4 py-2 rounded-lg border border-border font-medium text-sm hover:bg-muted transition-colors"
+                  data-testid="button-theme-toggle-mobile"
+                >
+                  {theme === "dark" ? (
+                    <>
+                      <Sun className="h-4 w-4 mr-2" />
+                      Light
+                    </>
+                  ) : (
+                    <>
+                      <Moon className="h-4 w-4 mr-2" />
+                      Dark
+                    </>
+                  )}
+                </button>
+                <a
+                  href="#contact"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    scrollToSection("#contact");
+                  }}
+                  className="flex-1 inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary text-primary-foreground font-medium text-sm hover:opacity-90 transition-opacity"
+                  data-testid="button-hire-me-mobile"
+                >
+                  Hire Me
+                </a>
+              </div>
             </div>
           </div>
         )}
