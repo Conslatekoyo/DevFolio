@@ -11,7 +11,7 @@ export default function Education() {
       color: "primary",
     },
     {
-      degree: "Diploma in Information Technology",
+      degree: "Information Technology",
       institution: "AkiraChix, Nairobi",
       period: "2022",
       description: "Comprehensive IT program covering software development, programming fundamentals, database management, and practical application development with focus on real-world projects.",

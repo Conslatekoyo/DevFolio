@@ -3,17 +3,17 @@ import { Quote } from "lucide-react";
 export default function Testimonials() {
   const testimonials = [
     {
-      quote: "Conslate was instrumental in transforming our idea into a real, user-friendly solution. His technical expertise combined with product thinking made all the difference.",
-      author: "Anonymous Client",
-      role: "Startup Founder",
-      initial: "A",
+      quote: "Conslate was instrumental in transforming our idea into a real, user-friendly solution. Her technical expertise combined with product thinking made all the difference.",
+      author: "Peter Sitati",
+      role: "CEO, Nars Technical",
+      initial: "P",
       gradient: "from-primary to-accent",
     },
     {
       quote: "Great at breaking down complex technical problems into simple, working solutions. Conslate's ability to understand both the tech and business side is remarkable.",
-      author: "Anonymous Client",
-      role: "Product Manager",
-      initial: "B",
+      author: "Caroline Mutua",
+      role: "Senior Product Manager, Microsoft",
+      initial: "C",
       gradient: "from-accent to-secondary",
     },
   ];

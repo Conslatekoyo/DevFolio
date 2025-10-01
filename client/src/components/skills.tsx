@@ -14,6 +14,7 @@ export default function Skills() {
     "Figma",
     "AWS Cloud",
     "REST APIs",
+
   ];
 
   const softSkills = [
